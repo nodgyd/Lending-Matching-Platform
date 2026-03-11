@@ -1,0 +1,27 @@
+# Core
+fastapi>=0.109,<0.115
+uvicorn[standard]>=0.27,<0.32
+
+# Database
+sqlalchemy>=2.0,<2.1
+alembic>=1.13,<1.14
+asyncpg>=0.29
+psycopg2-binary>=2.9
+
+# Validation & Serialization (pydantic v2)
+pydantic>=2.6,<3
+pydantic-settings>=2.1
+email-validator>=2.1
+
+# PDF Parsing (for future lender guideline import)
+pypdf>=4.0
+pdfplumber>=0.10
+
+# Utilities
+python-dotenv>=1.0
+httpx>=0.26
+
+# Testing
+pytest>=8.0
+pytest-asyncio>=0.23
+pytest-cov>=4.1
